@@ -3,7 +3,17 @@ document.addEventListener('DOMContentLoaded', () => {
     pt: {
       aboutTitle: 'Sobre Mim',
       aboutObjective:
-        '<strong>Resumo Profissional:</strong> Profissional com mais de 10 anos de experiência em edição de vídeo, atuando também em produção audiovisual e som direto.',
+        '<strong>Resumo Profissional:</strong> Profissional com mais de 10 anos de experiência em edição de vídeo, atuando também em produção audiovisual, som direto e marketing digital: social media, estratégia de conteúdo e vídeos para redes sociais.',
+      marketingTitle: 'Marketing Digital e Conteúdo',
+      marketingBody:
+        '<p>Além de editar, eu planejo e publico conteúdo para redes sociais, do roteiro à análise dos resultados.</p>' +
+        '<ul>' +
+        '<li><strong>Social media · Nosso Olhar Carioca (2025 – atual):</strong> pautas, roteiros curtos, captação e edição de Reels para uma página sobre o Rio com cerca de 13 mil seguidores, com foco em alcance e engajamento orgânico.</li>' +
+        '<li><strong>Conteúdo para TikTok e YouTube Shorts · CoreboysHubClips:</strong> curadoria, edição e publicação de cortes, com vídeos de 2,2 milhões, 1,3 milhão e 810 mil visualizações e acompanhamento das métricas de cada post.</li>' +
+        '<li><strong>Criação de conteúdo e copy · Lado B da Cena e @insidereismind:</strong> roteiros, carrosséis, legendas e newsletters no Substack sobre cinema e cultura pop, com gestão de comunidade.</li>' +
+        '<li><strong>Captação de clientes:</strong> criei uma <a href="orcamento/">página de orçamento com calculadora</a> e faço prospecção por e-mail para os meus serviços de vídeo.</li>' +
+        '</ul>' +
+        '<p><strong>Ferramentas:</strong> Instagram, TikTok, YouTube Shorts, Canva, CapCut, Notion, Google Planilhas e IA (ChatGPT, Gemini, Claude) para pesquisa e roteiro.</p>',
       aboutEducation:
         '<strong>Formação Acadêmica:</strong> Comunicação Social – PUC-Rio, formado em Junho/2024.',
       aboutLanguages:
@@ -52,6 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navYoutube: 'YouTube',
       navPortfolio: 'Portfólio',
       navDesign: 'Design Gráfico',
+      navMarketing: 'Marketing Digital',
       navRoteiros: 'Roteiros',
       navSkills: 'Habilidades',
       navExperience: 'Experiência',
@@ -61,7 +72,17 @@ document.addEventListener('DOMContentLoaded', () => {
     en: {
       aboutTitle: 'About Me',
       aboutObjective:
-        '<strong>Professional Summary:</strong> Video editor and videomaker with 10+ years of experience in editing, production, and direct sound.',
+        '<strong>Professional Summary:</strong> Video editor and videomaker with 10+ years of experience in editing, production and direct sound, also working in digital marketing: social media, content strategy and videos for social platforms.',
+      marketingTitle: 'Digital Marketing & Content',
+      marketingBody:
+        '<p>Beyond editing, I plan and publish content for social media, from the script to the results.</p>' +
+        '<ul>' +
+        '<li><strong>Social media · Nosso Olhar Carioca (2025 – present):</strong> topics, short scripts, shooting and editing Reels for an Instagram page about Rio with around 13K followers, focused on organic reach and engagement.</li>' +
+        '<li><strong>TikTok & YouTube Shorts content · CoreboysHubClips:</strong> curating, editing and publishing clips, with videos at 2.2M, 1.3M and 810K views and per-post performance tracking.</li>' +
+        '<li><strong>Content creation & copywriting · Lado B da Cena and @insidereismind:</strong> scripts, carousels, captions and Substack newsletters about cinema and pop culture, plus community management.</li>' +
+        '<li><strong>Client acquisition:</strong> I built a <a href="orcamento/">quote page with a price calculator</a> and run email prospecting for my video services.</li>' +
+        '</ul>' +
+        '<p><strong>Tools:</strong> Instagram, TikTok, YouTube Shorts, Canva, CapCut, Notion, Google Sheets and AI (ChatGPT, Gemini, Claude) for research and scripting.</p>',
       aboutEducation:
         '<strong>Education:</strong> Social Communication – PUC-Rio, graduated in June 2024.',
       aboutLanguages:
@@ -110,6 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navYoutube: 'YouTube',
       navPortfolio: 'Portfolio',
       navDesign: 'Graphic Design',
+      navMarketing: 'Digital Marketing',
       navRoteiros: 'Screenplays',
       navSkills: 'Skills',
       navExperience: 'Experience',
@@ -157,6 +179,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('showreel-caption').textContent = lang.showreelCaption;
     document.getElementById('equipment-title').textContent = lang.equipmentTitle;
     document.getElementById('design-title').textContent = lang.designTitle;
+    document.getElementById('marketing-title').textContent = lang.marketingTitle;
+    document.getElementById('marketing-body').innerHTML = lang.marketingBody;
 
     document.getElementById('roteiros-title').textContent = lang.roteirosTitle;
     document.getElementById('semifinalist-title').textContent =
@@ -192,6 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('nav-youtube').textContent = lang.navYoutube;
     document.getElementById('nav-portfolio').textContent = lang.navPortfolio;
     document.getElementById('nav-design').textContent = lang.navDesign;
+    document.getElementById('nav-marketing').textContent = lang.navMarketing;
     document.getElementById('nav-roteiros').textContent = lang.navRoteiros;
     document.getElementById('nav-skills').textContent = lang.navSkills;
     document.getElementById('nav-experience').textContent = lang.navExperience;
