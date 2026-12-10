@@ -13,7 +13,8 @@ document.addEventListener('DOMContentLoaded', () => {
         '<li><strong>Criação de conteúdo e copy · Lado B da Cena e @insidereismind:</strong> roteiros, carrosséis, legendas e newsletters no Substack sobre cinema e cultura pop, com gestão de comunidade.</li>' +
         '<li><strong>Captação de clientes:</strong> criei uma <a href="orcamento/">página de orçamento com calculadora</a> e faço prospecção por e-mail para os meus serviços de vídeo.</li>' +
         '</ul>' +
-        '<p><strong>Ferramentas:</strong> Instagram, TikTok, YouTube Shorts, Canva, CapCut, Notion, Google Planilhas e IA (ChatGPT, Gemini, Claude) para pesquisa e roteiro.</p>',
+        '<p><strong>Ferramentas:</strong> Instagram, TikTok, YouTube Shorts, Google Analytics, Canva, CapCut, Notion, Google Planilhas e IA (ChatGPT, Gemini, Claude) para pesquisa e roteiro.</p>' +
+        '<p><strong>Certificações:</strong> Redes Sociais e Estratégias de Engajamento (Senac, 2026) · Google Analytics (Google).</p>',
       aboutEducation:
         '<strong>Formação Acadêmica:</strong> Comunicação Social – PUC-Rio, formado em Junho/2024.',
       aboutLanguages:
@@ -82,7 +83,8 @@ document.addEventListener('DOMContentLoaded', () => {
         '<li><strong>Content creation & copywriting · Lado B da Cena and @insidereismind:</strong> scripts, carousels, captions and Substack newsletters about cinema and pop culture, plus community management.</li>' +
         '<li><strong>Client acquisition:</strong> I built a <a href="orcamento/">quote page with a price calculator</a> and run email prospecting for my video services.</li>' +
         '</ul>' +
-        '<p><strong>Tools:</strong> Instagram, TikTok, YouTube Shorts, Canva, CapCut, Notion, Google Sheets and AI (ChatGPT, Gemini, Claude) for research and scripting.</p>',
+        '<p><strong>Tools:</strong> Instagram, TikTok, YouTube Shorts, Google Analytics, Canva, CapCut, Notion, Google Sheets and AI (ChatGPT, Gemini, Claude) for research and scripting.</p>' +
+        '<p><strong>Certifications:</strong> Social Media and Engagement Strategies (Senac, 2026) · Google Analytics (Google).</p>',
       aboutEducation:
         '<strong>Education:</strong> Social Communication – PUC-Rio, graduated in June 2024.',
       aboutLanguages:
