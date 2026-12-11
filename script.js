@@ -35,7 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
       verticalTitle: 'Short-form · Redes Sociais',
       showreelCaption: 'Showreel 2026 · 1:28',
       equipmentTitle: 'Equipamentos:',
-      designTitle: 'Design Gráfico',
+      designTitle: 'Design para Divulgação',
+      designDesc: 'Pôsteres, flyers e identidade visual para divulgação em redes sociais e eventos.',
 
       roteirosTitle: 'Roteiros',
       semifinalistTitle: 'Roteiro Semifinalista',
@@ -66,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navAbout: 'Sobre',
       navYoutube: 'YouTube',
       navPortfolio: 'Portfólio',
-      navDesign: 'Design Gráfico',
+      navDesign: 'Design',
       navMarketing: 'Marketing Digital',
       navRoteiros: 'Roteiros',
       navSkills: 'Habilidades',
@@ -109,7 +110,8 @@ document.addEventListener('DOMContentLoaded', () => {
       verticalTitle: 'Short-form · Social Media',
       showreelCaption: 'Showreel 2026 · 1:28',
       equipmentTitle: 'Equipment:',
-      designTitle: 'Graphic Design',
+      designTitle: 'Promotional Design',
+      designDesc: 'Posters, flyers and visual identity to promote content on social media and events.',
 
       roteirosTitle: 'Screenplays',
       semifinalistTitle: 'Semifinalist Screenplay',
@@ -140,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navAbout: 'About',
       navYoutube: 'YouTube',
       navPortfolio: 'Portfolio',
-      navDesign: 'Graphic Design',
+      navDesign: 'Design',
       navMarketing: 'Digital Marketing',
       navRoteiros: 'Screenplays',
       navSkills: 'Skills',
@@ -189,6 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('showreel-caption').textContent = lang.showreelCaption;
     document.getElementById('equipment-title').textContent = lang.equipmentTitle;
     document.getElementById('design-title').textContent = lang.designTitle;
+    document.getElementById('design-desc').textContent = lang.designDesc;
     document.getElementById('marketing-title').textContent = lang.marketingTitle;
     document.getElementById('marketing-body').innerHTML = lang.marketingBody;
 
