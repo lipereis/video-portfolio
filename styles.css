@@ -578,3 +578,7 @@ footer p {
   .vertical-gallery { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
   .screenplay-gallery.standard { grid-template-columns: 1fr; }
 }
+
+.mkt-case{border:1px solid currentColor;border-radius:8px;padding:16px 20px;margin:16px 0 20px;}
+.mkt-case h3{margin:0 0 8px;}
+.mkt-case p{margin:6px 0;}

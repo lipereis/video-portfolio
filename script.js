@@ -3,10 +3,14 @@ document.addEventListener('DOMContentLoaded', () => {
     pt: {
       aboutTitle: 'Sobre Mim',
       aboutObjective:
-        '<strong>Resumo Profissional:</strong> Profissional com mais de 10 anos de experiência em edição de vídeo, atuando também em produção audiovisual, som direto e marketing digital: social media, estratégia de conteúdo e vídeos para redes sociais.',
+        '<strong>Resumo Profissional:</strong> Editor de vídeo desde 2014, profissionalmente desde 2019, atuando também em produção audiovisual, som direto e marketing digital: social media, estratégia de conteúdo e vídeos para redes sociais.',
       marketingTitle: 'Marketing Digital e Conteúdo',
       marketingBody:
         '<p>Além de editar, eu planejo e publico conteúdo para redes sociais, do roteiro à análise dos resultados.</p>' +
+        '<div class="mkt-case"><h3>Case · Nosso Olhar Carioca</h3>' +
+        '<p><strong>Desafio:</strong> manter uma página sobre o Rio de Janeiro relevante no Instagram com conteúdo em vídeo frequente e com cara de cinema.</p>' +
+        '<p><strong>O que eu faço:</strong> pautas, roteiros curtos, captação, edição, color grading, legendas e publicação dos Reels, e acompanho os resultados para ajustar ganchos e formatos.</p>' +
+        '<p><strong>Resultado:</strong> página com cerca de 13 mil seguidores. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">Ver no Instagram</a></p></div>' +
         '<ul>' +
         '<li><strong>Social media · Nosso Olhar Carioca (2025 – atual):</strong> pautas, roteiros curtos, captação e edição de Reels para uma página sobre o Rio com cerca de 13 mil seguidores, com foco em alcance e engajamento orgânico.</li>' +
         '<li><strong>Conteúdo para TikTok e YouTube Shorts · CoreboysHubClips:</strong> curadoria, edição e publicação de cortes, com vídeos de 2,2 milhões, 1,3 milhão e 810 mil visualizações e acompanhamento das métricas de cada post.</li>' +
@@ -73,10 +77,14 @@ document.addEventListener('DOMContentLoaded', () => {
     en: {
       aboutTitle: 'About Me',
       aboutObjective:
-        '<strong>Professional Summary:</strong> Video editor and videomaker with 10+ years of experience in editing, production and direct sound, also working in digital marketing: social media, content strategy and videos for social platforms.',
+        '<strong>Professional Summary:</strong> Video editor since 2014, professionally since 2019, also working in audiovisual production, direct sound and digital marketing: social media, content strategy and videos for social platforms.',
       marketingTitle: 'Digital Marketing & Content',
       marketingBody:
         '<p>Beyond editing, I plan and publish content for social media, from the script to the results.</p>' +
+        '<div class="mkt-case"><h3>Case · Nosso Olhar Carioca</h3>' +
+        '<p><strong>Challenge:</strong> keep an Instagram page about Rio de Janeiro relevant with frequent, cinematic video content.</p>' +
+        '<p><strong>What I do:</strong> topics, short scripts, shooting, editing, color grading, captions and publishing the Reels, and I track results to adjust hooks and formats.</p>' +
+        '<p><strong>Result:</strong> page with around 13K followers. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">See it on Instagram</a></p></div>' +
         '<ul>' +
         '<li><strong>Social media · Nosso Olhar Carioca (2025 – present):</strong> topics, short scripts, shooting and editing Reels for an Instagram page about Rio with around 13K followers, focused on organic reach and engagement.</li>' +
         '<li><strong>TikTok & YouTube Shorts content · CoreboysHubClips:</strong> curating, editing and publishing clips, with videos at 2.2M, 1.3M and 810K views and per-post performance tracking.</li>' +
