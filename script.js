@@ -11,6 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
         '<p><strong>Desafio:</strong> manter uma página sobre o Rio de Janeiro relevante no Instagram com conteúdo em vídeo frequente e com cara de cinema.</p>' +
         '<p><strong>O que eu faço:</strong> pautas, roteiros curtos, captação, edição, color grading, legendas e publicação dos Reels, e acompanho os resultados para ajustar ganchos e formatos.</p>' +
         '<p><strong>Resultado:</strong> página com cerca de 22 mil seguidores. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">Ver no Instagram</a></p></div>' +
+        '<div class="mkt-case"><h3>Case · CoreboysHubClips</h3>' +
+        '<p><strong>Desafio:</strong> transformar horas de live em vídeos curtos que prendam quem está rolando o feed no TikTok e no YouTube Shorts.</p>' +
+        '<p><strong>O que eu faço:</strong> curadoria dos momentos com potencial de viralizar, gancho nos primeiros segundos, edição em ritmo de corte, legendas e publicação, e acompanho as métricas para repetir os formatos que funcionam.</p>' +
+        '<p><strong>Resultado:</strong> vídeos com 2,2 milhões, 1,3 milhão, 810 mil e 742 mil visualizações orgânicas e cerca de 1 milhão de curtidas no TikTok. <a href="https://www.tiktok.com/@coreboyshubclips" target="_blank" rel="noopener">Ver no TikTok</a></p></div>' +
         '<ul>' +
         '<li><strong>Social media · Nosso Olhar Carioca (2025 – atual):</strong> pautas, roteiros curtos, captação e edição de Reels para uma página sobre o Rio com cerca de 22 mil seguidores, com foco em alcance e engajamento orgânico.</li>' +
         '<li><strong>Conteúdo para TikTok e YouTube Shorts · CoreboysHubClips:</strong> curadoria, edição e publicação de cortes, com vídeos de 2,2 milhões, 1,3 milhão e 810 mil visualizações e acompanhamento das métricas de cada post.</li>' +
@@ -86,6 +90,10 @@ document.addEventListener('DOMContentLoaded', () => {
         '<p><strong>Challenge:</strong> keep an Instagram page about Rio de Janeiro relevant with frequent, cinematic video content.</p>' +
         '<p><strong>What I do:</strong> topics, short scripts, shooting, editing, color grading, captions and publishing the Reels, and I track results to adjust hooks and formats.</p>' +
         '<p><strong>Result:</strong> page with around 22K followers. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">See it on Instagram</a></p></div>' +
+        '<div class="mkt-case"><h3>Case · CoreboysHubClips</h3>' +
+        '<p><strong>Challenge:</strong> turn hours of livestream into short videos that stop people scrolling on TikTok and YouTube Shorts.</p>' +
+        '<p><strong>What I do:</strong> pick the moments with viral potential, hook viewers in the first seconds, edit at clip pace, add captions and publish, and track metrics to repeat the formats that work.</p>' +
+        '<p><strong>Result:</strong> videos with 2.2M, 1.3M, 810K and 742K organic views and around 1M likes on TikTok. <a href="https://www.tiktok.com/@coreboyshubclips" target="_blank" rel="noopener">See it on TikTok</a></p></div>' +
         '<ul>' +
         '<li><strong>Social media · Nosso Olhar Carioca (2025 – present):</strong> topics, short scripts, shooting and editing Reels for an Instagram page about Rio with around 22K followers, focused on organic reach and engagement.</li>' +
         '<li><strong>TikTok & YouTube Shorts content · CoreboysHubClips:</strong> curating, editing and publishing clips, with videos at 2.2M, 1.3M and 810K views and per-post performance tracking.</li>' +
