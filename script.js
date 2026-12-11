@@ -10,9 +10,9 @@ document.addEventListener('DOMContentLoaded', () => {
         '<div class="mkt-case"><h3>Case · Nosso Olhar Carioca</h3>' +
         '<p><strong>Desafio:</strong> manter uma página sobre o Rio de Janeiro relevante no Instagram com conteúdo em vídeo frequente e com cara de cinema.</p>' +
         '<p><strong>O que eu faço:</strong> pautas, roteiros curtos, captação, edição, color grading, legendas e publicação dos Reels, e acompanho os resultados para ajustar ganchos e formatos.</p>' +
-        '<p><strong>Resultado:</strong> página com cerca de 13 mil seguidores. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">Ver no Instagram</a></p></div>' +
+        '<p><strong>Resultado:</strong> página com cerca de 22 mil seguidores. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">Ver no Instagram</a></p></div>' +
         '<ul>' +
-        '<li><strong>Social media · Nosso Olhar Carioca (2025 – atual):</strong> pautas, roteiros curtos, captação e edição de Reels para uma página sobre o Rio com cerca de 13 mil seguidores, com foco em alcance e engajamento orgânico.</li>' +
+        '<li><strong>Social media · Nosso Olhar Carioca (2025 – atual):</strong> pautas, roteiros curtos, captação e edição de Reels para uma página sobre o Rio com cerca de 22 mil seguidores, com foco em alcance e engajamento orgânico.</li>' +
         '<li><strong>Conteúdo para TikTok e YouTube Shorts · CoreboysHubClips:</strong> curadoria, edição e publicação de cortes, com vídeos de 2,2 milhões, 1,3 milhão e 810 mil visualizações e acompanhamento das métricas de cada post.</li>' +
         '<li><strong>Criação de conteúdo e copy · Lado B da Cena e @insidereismind:</strong> roteiros, carrosséis, legendas e newsletters no Substack sobre cinema e cultura pop, com gestão de comunidade.</li>' +
         '<li><strong>Captação de clientes:</strong> criei uma <a href="orcamento/">página de orçamento com calculadora</a> e faço prospecção por e-mail para os meus serviços de vídeo.</li>' +
@@ -84,9 +84,9 @@ document.addEventListener('DOMContentLoaded', () => {
         '<div class="mkt-case"><h3>Case · Nosso Olhar Carioca</h3>' +
         '<p><strong>Challenge:</strong> keep an Instagram page about Rio de Janeiro relevant with frequent, cinematic video content.</p>' +
         '<p><strong>What I do:</strong> topics, short scripts, shooting, editing, color grading, captions and publishing the Reels, and I track results to adjust hooks and formats.</p>' +
-        '<p><strong>Result:</strong> page with around 13K followers. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">See it on Instagram</a></p></div>' +
+        '<p><strong>Result:</strong> page with around 22K followers. <a href="https://www.instagram.com/nossoolharcarioca/" target="_blank" rel="noopener">See it on Instagram</a></p></div>' +
         '<ul>' +
-        '<li><strong>Social media · Nosso Olhar Carioca (2025 – present):</strong> topics, short scripts, shooting and editing Reels for an Instagram page about Rio with around 13K followers, focused on organic reach and engagement.</li>' +
+        '<li><strong>Social media · Nosso Olhar Carioca (2025 – present):</strong> topics, short scripts, shooting and editing Reels for an Instagram page about Rio with around 22K followers, focused on organic reach and engagement.</li>' +
         '<li><strong>TikTok & YouTube Shorts content · CoreboysHubClips:</strong> curating, editing and publishing clips, with videos at 2.2M, 1.3M and 810K views and per-post performance tracking.</li>' +
         '<li><strong>Content creation & copywriting · Lado B da Cena and @insidereismind:</strong> scripts, carousels, captions and Substack newsletters about cinema and pop culture, plus community management.</li>' +
         '<li><strong>Client acquisition:</strong> I built a <a href="orcamento/">quote page with a price calculator</a> and run email prospecting for my video services.</li>' +
