@@ -582,3 +582,8 @@ footer p {
 .mkt-case{border:1px solid currentColor;border-radius:8px;padding:16px 20px;margin:16px 0 20px;}
 .mkt-case h3{margin:0 0 8px;}
 .mkt-case p{margin:6px 0;}
+
+/* logo: light emblem on dark theme, dark emblem on light theme */
+.brand .logo-on-light { display: none; }
+html[data-theme="light"] .brand .logo-on-dark { display: none; }
+html[data-theme="light"] .brand .logo-on-light { display: inline-block; }
