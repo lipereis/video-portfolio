@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       contactPhone: 'Telefone: (21) 9 7455-4444',
       contactEmail:
-        "E-mail: <a href='mailto:lipereis99@hotmail.com'>lipereis99@hotmail.com</a>",
+        "E-mail: <a href='mailto:felipedrg02@gmail.com'>felipedrg02@gmail.com</a>",
       contactLinkedIn:
         "LinkedIn: <a href='https://www.linkedin.com/in/felipe-gomes-0220b7247/' target='_blank'>Felipe Gomes</a>",
 
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       contactPhone: 'Phone: (21) 9 7455-4444',
       contactEmail:
-        "Email: <a href='mailto:lipereis99@hotmail.com'>lipereis99@hotmail.com</a>",
+        "Email: <a href='mailto:felipedrg02@gmail.com'>felipedrg02@gmail.com</a>",
       contactLinkedIn:
         "LinkedIn: <a href='https://www.linkedin.com/in/felipe-gomes-0220b7247/' target='_blank'>Felipe Gomes</a>",
 
